@@ -1,0 +1,10 @@
+secrets.h
+build/
+*.elf
+*.bin
+*.hex
+*.o
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
